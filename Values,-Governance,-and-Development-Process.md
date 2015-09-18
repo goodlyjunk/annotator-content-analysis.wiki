@@ -10,7 +10,7 @@ As a project of the Goodly Institute, the Text Thresher (Annotator Content Analy
 The governance structure of the Text Thresher (Annotator Content Analysis) project seeks to be one of moderated consensus. Decisions about project direction, technologies used, order of operations, design considerations, agreements with funders, and even allocation of compensation will continue to be guided and moderated by Nick Adams. Each major decision has been and will be taken with input from the Senior developers (defined by contribution and commitment to the project) and usually with the input of the full team. As the project grows, this model may evolve into something that may be more formally described as a Consensus Model including a Senior Board and a Benevolent Leader (Nick Adams), closer in style to the iPython/Jupytr project: https://github.com/jupyter/governance/blob/master/governance.md. For now, team members can trust that the full team will value any input toward the goal of creating a research tool for general application. After all, while Benevolent Leader Nick Adams knows what the tool should do and has an increasing knowledge of programming architecture, he relies on the expertise of the development team. This project only succeeds to the extent that team members invest their creativity and good sense into the project. So, we want to encourage team members to feel ownership over the project and its goals/direction. 
 
 
-## Development practices
+## Development Process
 
 The Text Thresher (ACA) team uses various tools and procedures seeking to 
 * make everyday development smooth, productive and effective;
