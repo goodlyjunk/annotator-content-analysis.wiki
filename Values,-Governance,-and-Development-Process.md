@@ -51,6 +51,7 @@ Github offers documentation about the PR process here (KBase uses the “Fork an
 
 ### Coding Style Guide [let's harvest whatever is useful from elsewhere and edit.]
 [Julia Code Style Guide](https://github.com/JuliaLang/julia/blob/master/CONTRIBUTING.md)
+
 [AirBnB - ES6 Javascript Style Guide](https://github.com/airbnb/javascript)
 
 
